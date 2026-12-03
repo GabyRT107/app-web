@@ -440,7 +440,12 @@ elif seccion == "Ensayo":
     st.markdown('<div class="sub-header">Selecciona un archivo para leerlo cómodamente en pantalla.</div>', unsafe_allow_html=True)  
 
     ensayos_disponibles = {
-        "📄 Ensayo de IA (Subproducto No. 5)": "documentos/Actividad_Desarrollo_Subproducto_No_5_Ensayo.pdf"
+        "📄 Subproducto No. 1 - Aprendizaje Automático (Apertura)": "documentos/Actividad Apertura Subproducto No1 Aprendizaje Automático.pdf",
+        "📝 Subproducto No. 2 - Aprendizaje Automático Supervisado": "documentos/Actividad Desarrollo Subproducto No 2 Aprendizaje Automático Supervisado.docx",
+        "📄 Subproducto No. 3 - Aprendizaje Automático No Supervisado": "documentos/Actividad Desarrollo Subproducto No3 Aprendizaje Automático No Supervisado.pdf",
+        "📄 Subproducto No. 5 - Ensayo de IA": "documentos/Actividad_Desarrollo_Subproducto_No_5_Ensayo.pdf",
+        "📄 Producto II - Unidad II": "documentos/Producto II_Unidad II.pdf",
+        "📄 Producto 3 - Unidad III": "documentos/Producto 3 Unidad III.pdf"
     }
 
     col_seleccion, col_vacio = st.columns([2, 1])
