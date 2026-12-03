@@ -441,7 +441,7 @@ elif seccion == "Ensayo":
 
     ensayos_disponibles = {
         "📄 Subproducto No. 1 - Aprendizaje Automático (Apertura)": "documentos/Actividad Apertura Subproducto No1 Aprendizaje Automático.pdf",
-        "📝 Subproducto No. 2 - Aprendizaje Automático Supervisado": "documentos/Actividad Desarrollo Subproducto No 2 Aprendizaje Automático Supervisado.docx",
+        "📄 Subproducto No. 2 - Aprendizaje Automático Supervisado": "documentos/Actividad Desarrollo Subproducto No 2 Aprendizaje Automático Supervisado.pdf",
         "📄 Subproducto No. 3 - Aprendizaje Automático No Supervisado": "documentos/Actividad Desarrollo Subproducto No3 Aprendizaje Automático No Supervisado.pdf",
         "📄 Subproducto No. 5 - Ensayo de IA": "documentos/Actividad_Desarrollo_Subproducto_No_5_Ensayo.pdf",
         "📄 Producto II - Unidad II": "documentos/Producto II_Unidad II.pdf",
